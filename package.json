@@ -1,0 +1,40 @@
+{
+  "name": "com.stagetime.billiards",
+  "version": "0.1.0",
+  "displayName": "StageTime Billiards",
+  "description": "A networked pool / billiards table for StageTime worlds: American 8-ball and 9-ball, Japanese and Korean 4-ball and three-cushion carom, for VR (two-handed cue), desktop, gamepad and touch players. Drop the BilliardsTable prefab into a world; several tables per world. Ported from VRCBilliards: Community Edition (MIT).",
+  "unity": "6000.3",
+  "keywords": [
+    "stagetime",
+    "billiards",
+    "pool",
+    "8-ball",
+    "9-ball",
+    "carom",
+    "game",
+    "vr",
+    "multiplayer"
+  ],
+  "author": {
+    "name": "Virtuware",
+    "url": "https://stagetimevr.com"
+  },
+  "license": "MIT",
+  "licensesUrl": "https://github.com/Virtuware/StageTime-Billiards/blob/main/LICENSE",
+  "documentationUrl": "https://github.com/Virtuware/StageTime-Billiards/blob/main/README.md",
+  "changelogUrl": "https://github.com/Virtuware/StageTime-Billiards/blob/main/CHANGELOG.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Virtuware/StageTime-Billiards.git"
+  },
+  "dependencies": {
+    "com.stagetime.sdk": "0.5.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo Scene",
+      "description": "A world with an STWorld root, a floor, two lamps and two tables (one rotated). Open it and press Play to try the table in the local preview.",
+      "path": "Samples~/Demo Scene"
+    }
+  ]
+}
